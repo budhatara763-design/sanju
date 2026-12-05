@@ -1,0 +1,3 @@
+setA={124}
+setB={678}
+print(A।B)        
